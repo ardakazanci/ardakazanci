@@ -16,5 +16,5 @@ jobs:
       - uses: gautamkrishnar/blog-post-workflow@v1
         with:
           feed_list: "https://ardakazanci.com/rss.xml"
-          max_post_count: 5
+          max_post_count: 3
           commit_message: "Update latest blog posts"
