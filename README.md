@@ -6,8 +6,6 @@
 
 </div>
 
-Android developer · Kotlin & Jetpack Compose · Istanbul
-
 ### Latest posts
 
 <!-- BLOG-POST-LIST:START -->
@@ -15,5 +13,3 @@ Android developer · Kotlin & Jetpack Compose · Istanbul
 - [computedStateOf in Jetpack Compose: Skipping Recompositions Without derivedStateOf Cache Overhead](https://ardakazanci.com/posts/computed-state-of-jetpack-compose-vs-derived-state-of/)
 - [Progressive Blur in Jetpack Compose 1.13: Four Interactive Patterns Worth Shipping](https://ardakazanci.com/posts/progressive-blur-jetpack-compose-four-patterns/)
 <!-- BLOG-POST-LIST:END -->
-
-[ardakazanci.com](https://ardakazanci.com)
