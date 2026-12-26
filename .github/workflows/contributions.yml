@@ -1,0 +1,31 @@
+name: Update contributions
+
+on:
+  schedule:
+    - cron: "23 4 * * *"   # every day at 04:23 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: contributions
+
+jobs:
+  update-readme:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Add new pull requests to the README
+        run: python3 .github/scripts/update_contributions.py
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      - name: Commit if the README changed
+        run: |
+          git diff --quiet README.md && exit 0
+          git config user.name "contributions-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update contributions" README.md
+          git pull --rebase
+          git push
