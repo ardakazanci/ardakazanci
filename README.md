@@ -23,6 +23,11 @@ Android developer in Istanbul. I build with Kotlin and Jetpack Compose, publish 
 - [Glassmorphism-Effect-With-JetpackCompose](https://github.com/ardakazanci/Glassmorphism-Effect-With-JetpackCompose): a glassmorphism effect
 - [JetpackCompose-New-Style-API](https://github.com/ardakazanci/JetpackCompose-New-Style-API): examples of the Compose Style API
 
+### Apps on Google Play
+
+- [TrendGit AI](https://play.google.com/store/apps/details?id=com.akazanci.trendinggithubrepos): browse trending open-source repositories, with summaries generated on the device
+- [Knot Recipes](https://play.google.com/store/apps/details?id=com.jumbobear.knotrecipes): an offline, interactive 3D guide to 111 knots
+
 ### Latest posts
 
 <!-- BLOG-POST-LIST:START -->
