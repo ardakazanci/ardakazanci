@@ -34,4 +34,6 @@ Android developer in Istanbul. I build with Kotlin and Jetpack Compose, publish 
 - [Modifier.particles in Jetpack Compose: Turning Images Into Dust](https://ardakazanci.com/posts/compose-modifier-particles-dissolve-images-into-dust/)
 - [DataStore fetchCurrentData&lpar;&rpar;: One-Shot Reads Without data.first&lpar;&rpar;](https://ardakazanci.com/posts/datastore-fetchcurrentdata-vs-data-first/)
 - [computedStateOf in Jetpack Compose: Skipping Recompositions Without derivedStateOf Cache Overhead](https://ardakazanci.com/posts/computed-state-of-jetpack-compose-vs-derived-state-of/)
+- [Progressive Blur in Jetpack Compose 1.13: Four Interactive Patterns Worth Shipping](https://ardakazanci.com/posts/progressive-blur-jetpack-compose-four-patterns/)
+- [Kotlin 2.5.0-RC2 Value Objects: Modeling Android MVI State Without Identity](https://ardakazanci.com/posts/kotlin-2-5-value-objects-android-mvi-state/)
 <!-- BLOG-POST-LIST:END -->
