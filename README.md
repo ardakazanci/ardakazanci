@@ -6,6 +6,23 @@
 
 </div>
 
+Android developer in Istanbul. I build with Kotlin and Jetpack Compose, publish open-source Compose samples, and contribute fixes to the libraries I use.
+
+### Open source contributions
+
+| Project | What I contributed |
+|---|---|
+| [AndroidX](https://github.com/androidx/androidx) | Keyed `ViewModel` support for `ComponentActivity.viewModels()`, so one activity can hold several instances of the same type ([#900](https://github.com/androidx/androidx/pull/900)) |
+| [Haze](https://github.com/chrisbanes/haze) | Tests for light and dark Cupertino materials ([#1114](https://github.com/chrisbanes/haze/pull/1114)) and a documentation fix ([#1093](https://github.com/chrisbanes/haze/pull/1093)) |
+| [apksim](https://github.com/aglose/apksim) | Option handling and fast failure in the relaunch script, with a test ([#1180](https://github.com/aglose/apksim/pull/1180)) |
+
+### Projects I maintain
+
+- [JetpackCompose_Playgrounds](https://github.com/ardakazanci/JetpackCompose_Playgrounds): ten small games, charts and gesture demos
+- [LiquidGlass-JetpackCompose](https://github.com/ardakazanci/LiquidGlass-JetpackCompose): a liquid glass effect
+- [Glassmorphism-Effect-With-JetpackCompose](https://github.com/ardakazanci/Glassmorphism-Effect-With-JetpackCompose): a glassmorphism effect
+- [JetpackCompose-New-Style-API](https://github.com/ardakazanci/JetpackCompose-New-Style-API): examples of the Compose Style API
+
 ### Latest posts
 
 <!-- BLOG-POST-LIST:START -->
