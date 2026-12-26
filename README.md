@@ -10,11 +10,13 @@ Android developer in Istanbul. I build with Kotlin and Jetpack Compose, publish 
 
 ### Open source contributions
 
+<!-- CONTRIBUTIONS:START -->
 | Project | What I contributed |
 |---|---|
 | [AndroidX](https://github.com/androidx/androidx) | Keyed `ViewModel` support for `ComponentActivity.viewModels()`, so one activity can hold several instances of the same type ([#900](https://github.com/androidx/androidx/pull/900)) |
 | [Haze](https://github.com/chrisbanes/haze) | Tests for light and dark Cupertino materials ([#1114](https://github.com/chrisbanes/haze/pull/1114)) and a documentation fix ([#1093](https://github.com/chrisbanes/haze/pull/1093)) |
 | [apksim](https://github.com/aglose/apksim) | Option handling and fast failure in the relaunch script, with a test ([#1180](https://github.com/aglose/apksim/pull/1180)) |
+<!-- CONTRIBUTIONS:END -->
 
 ### Projects I maintain
 
