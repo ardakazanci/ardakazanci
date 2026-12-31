@@ -21,6 +21,14 @@ Android developer in Istanbul. I build with Kotlin and Jetpack Compose, publish 
 
 ### Projects I maintain
 
+**Library and IDE plugins**
+
+- [material-motion](https://github.com/ardakazanci/material-motion): Material 3 transitions for Jetpack Compose, driven by the theme's `MotionScheme`. [![Maven Central](https://img.shields.io/maven-central/v/io.github.ardakazanci/material-motion?color=0b7a55&style=flat-square)](https://central.sonatype.com/artifact/io.github.ardakazanci/material-motion)
+- [DroidProgressBar](https://github.com/ardakazanci/DroidProgressBar): an animated Android robot on the progress bars of Android Studio and other JetBrains IDEs. [![JetBrains Marketplace](https://img.shields.io/jetbrains/plugin/v/33446?label=marketplace&logo=jetbrains&color=000000&style=flat-square)](https://plugins.jetbrains.com/plugin/33446-droid-progress-bar)
+- [PowerShatter](https://github.com/ardakazanci/PowerShatter): a JetBrains IDE plugin that shatters deleted code like glass and rebuilds it on undo. In development, with no release yet.
+
+**Jetpack Compose samples**
+
 - [JetpackCompose_Playgrounds](https://github.com/ardakazanci/JetpackCompose_Playgrounds): ten small games, charts and gesture demos
 - [LiquidGlass-JetpackCompose](https://github.com/ardakazanci/LiquidGlass-JetpackCompose): a liquid glass effect
 - [Glassmorphism-Effect-With-JetpackCompose](https://github.com/ardakazanci/Glassmorphism-Effect-With-JetpackCompose): a glassmorphism effect
